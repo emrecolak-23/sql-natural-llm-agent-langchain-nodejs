@@ -1,0 +1,40 @@
+{
+  "name": "typecode",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/app.js",
+  "scripts": {
+    "start": "node --import ts-node/esm app.ts",
+    "dev": "tsx watch app.ts",
+    "build": "tsc",
+    "run": "node dist/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.22.0",
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.4.0",
+    "@types/sql.js": "^1.4.9",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@langchain/classic": "^1.0.23",
+    "@langchain/community": "^1.1.23",
+    "@langchain/core": "^1.1.32",
+    "@langchain/langgraph": "^1.2.2",
+    "@langchain/openai": "^1.2.13",
+    "boxen": "^8.0.1",
+    "chromadb": "^3.3.3",
+    "dotenv": "^17.3.1",
+    "langchain": "^1.2.31",
+    "sql.js": "^1.14.1",
+    "zod": "^4.3.6"
+  }
+}
